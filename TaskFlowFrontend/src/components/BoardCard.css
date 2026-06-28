@@ -1,0 +1,65 @@
+.board-card{
+background:#ffffff;
+border-radius:18px;
+padding:25px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:all .3s ease;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+border:1px solid #e5e7eb;
+}
+
+.board-card:hover{
+transform:translateY(-8px);
+box-shadow:0 20px 35px rgba(79,70,229,.18);
+}
+
+.board-top{
+display:flex;
+align-items:center;
+gap:15px;
+margin-bottom:18px;
+}
+
+.board-icon{
+width:55px;
+height:55px;
+border-radius:50%;
+background:#EEF2FF;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:28px;
+}
+
+.board-top h3{
+font-size:22px;
+color:#222;
+margin:0;
+}
+
+.board-description{
+color:#666;
+line-height:1.6;
+margin-bottom:20px;
+min-height:60px;
+}
+
+.open-btn{
+width:100%;
+padding:14px;
+border:none;
+border-radius:10px;
+background:#4F46E5;
+color:white;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+transition:all .3s ease;
+}
+
+.open-btn:hover{
+background:#3730A3;
+transform:scale(1.03);
+}
